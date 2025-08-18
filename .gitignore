@@ -71,7 +71,6 @@ logs/
 volumes/
 
 # Repos directory (contains external code)
-repos/
 
 # Temporary files
 *.tmp
